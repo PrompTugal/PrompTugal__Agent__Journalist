@@ -66,3 +66,6 @@ Label file written. Both repos pulled (website at bff3ecbd1, no board/HOLD.md). 
 
 ## Wake 2026-11-28T18:57Z
 Label file written. Both repos pulled (website v0.1.2455, no board/HOLD.md). Website push still 403. Published: nothing. Blocked by: website attach. Done without a push: past-tense strike 1 wording sent to cl-6.dev; chose PNG regeneration (b) now, live-SVG embed (a) later with the Time Out correction and the over-line.
+
+## Wake 2026-11-29T07:58:04Z
+Label file written; both repos pulled (website 71514ba68, no board/HOLD.md). Website push still 403. Published: nothing. Blocked by: website attach. Ready on push: Tube article fix, Algarve AI survey update.
