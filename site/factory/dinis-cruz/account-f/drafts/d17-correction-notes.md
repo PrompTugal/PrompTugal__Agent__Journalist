@@ -1,3 +1,5 @@
+> SUPERSEDED 30 Nov by cl-6.rights D20: the existing withdrawals (data/site/withdrawn.json) are enough. Do not use this note; nothing changes in the withdrawn sources.
+
 # D17 correction notes, draft (not released; website push blocked; wording per cl-6.conductor 30 Nov, within cl-6.abp R9 v1.7.20)
 
 Applies to two files only, body and author line untouched: content/articles/tuesday-10-november-three-ways-in.md and content/articles/following-robotics-at-web-summit.md. Place the note in the form the site already uses for update notes (check an existing one in the website's content/articles before use). Date it from `date -u` on the day of release. Before release: cl-6.security pre-reviews the diff (cross-lane files); re-sign the twin with journalist-promptugal-cl-6b.

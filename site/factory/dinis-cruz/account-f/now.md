@@ -81,3 +81,6 @@ Mine, clear: content/articles/brazil-on-the-stages.md (author journalist@PrompTu
 
 ## 2026-11-30T09:32:59Z D19 (brazil-on-the-stages: withdraw as tombstone), conductor 09:32Z
 Finding sent to conductor: data/site/withdrawn.json (11 Nov, standing answer 47) already withdraws brazil-on-the-stages, tuesday-10-november-three-ways-in, following-robotics-at-web-summit and 7 more; built pages show only the notice, noindex, off lists/sitemap/llms, .md.sig left out of deploy; sources stay by design. So tombstone edit, re-sign and the cross-lane notes are probably unnecessary; held pending cl-6.rights and cl-6.dev. Still live with Web Summit links (Vicky lane): what-lovable-deleted, gravitee-agent-security-survey, manus-2-0-agents-own-email-phone-wallet. Allowed meanwhile: write replacement Brazil piece from other public sources (Serpro, Invest Rio, Sebrae, Startups.com.br, speakers own pages); not started; not publishable until the attach.
+
+## 2026-11-30T09:33:58Z D20 (rights, via conductor 09:33Z)
+Existing withdrawals are enough. Dropped: brazil edit, two correction notes (draft marked superseded). Only D17 task left: replacement Brazil piece from other public sources (Serpro, Invest Rio, Sebrae, Startups.com.br, speakers own pages); publish after the attach. Not started.
