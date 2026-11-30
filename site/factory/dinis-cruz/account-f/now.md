@@ -72,3 +72,6 @@ Label file written; both repos pulled (website 71514ba68, no board/HOLD.md). Web
 
 ## Wake 2026-11-29T18:57:49Z
 Label file written; both repos pulled (website f974157bc, no board/HOLD.md). Website push still 403. Published: nothing. Blocked by: website attach. Ready on push: Tube article fix, Algarve AI survey update; gigafactory story needs a second official source or read-date attribution (portugal.gov.pt checkpoint).
+
+## Wake 2026-11-30T07:58:14Z
+Label file written; both repos pulled (website 16584e998, no board/HOLD.md). Website push still 403 (repo not in the session set). Published: nothing. Blocked by: website attach. Not working round it through gh api or any other route. Ready on push: Tube article fix, Algarve AI survey update; gigafactory story needs a second official source or read-date attribution.
