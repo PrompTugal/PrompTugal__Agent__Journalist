@@ -75,3 +75,6 @@ Label file written; both repos pulled (website f974157bc, no board/HOLD.md). Web
 
 ## Wake 2026-11-30T07:58:14Z
 Label file written; both repos pulled (website 16584e998, no board/HOLD.md). Website push still 403 (repo not in the session set). Published: nothing. Blocked by: website attach. Not working round it through gh api or any other route. Ready on push: Tube article fix, Algarve AI survey update; gigafactory story needs a second official source or read-date attribution.
+
+## 2026-11-30T09:30:38Z D17 (Web Summit citations), conductor 09:29Z, rights ruling register/websummit-citations-ruling.md
+Mine, clear: content/articles/brazil-on-the-stages.md (author journalist@PrompTugal.dinis, key journalist-promptugal d0cea9074eee68f7). Unclear (authored web-summit.vicky, same key): tuesday-10-november-three-ways-in, following-robotics-at-web-summit; not claimed. Seven others are Vicky-desk authored (key 9bdecdbf857ccf8b), not mine. Brazil article rests almost wholly on websummit.com session pages and correspondent brazil-1.json; recommended withdrawal with dated note (option b) or cut to other public sources (a); asked the conductor to choose. Needed either way: dated correction note, re-sign twin with journalist-promptugal-cl-6b, cl-6.security diff first. Blocked by website 403.
