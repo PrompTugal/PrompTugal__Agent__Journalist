@@ -93,3 +93,6 @@ Label file written; both repos pulled (website 2ba468855, no board/HOLD.md). Web
 
 ## 2026-12-01T21:25:03Z four .sig files staged (conductor 21:27Z, abp ruling)
 Copied unchanged from PrompTugal__Agent__Conductor dev (417a3c8 per message; read at f15abf3) into staged-sigs/. sha256 prefixes match the conductor: atm c19a483d7cbeb21f, first-night 4ce5026e6502c312, payment-desk 46c949c2f16ac1dd, who-wrote-this e4612dedd0b87538. Signed by conductor-promptugal-cl-6-2 over built twins at website 80d2fba3. After the attach: copy unchanged to articles/<slug>.md.sig in my own signed commit, send the diff to cl-6.security first, tell conductor if any article text has changed.
+
+## 2026-12-01T23:35:38Z handover written (relayed maestro rotation request)
+See sessions/2026-12-01/handover.md. Stopped new work after this.

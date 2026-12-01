@@ -8,3 +8,5 @@
 6. Do the news pass since the last article (see now.md), fix, sign, gate, release.
 
 7. After a handover (26 Nov 2026): read sessions/2026-11-26/handover.md before anything else; it holds what is open, what the wake does and what must not be written (content/about/ until Dinis decides P11 item h).
+
+8. After the handover of 1 Dec 2026: read sessions/2026-12-01/handover.md first; it supersedes item 7 for what is open (the website attach is still missing; four conductor-signed .sig files wait in staged-sigs/).
