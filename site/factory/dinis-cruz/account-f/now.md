@@ -87,3 +87,6 @@ Existing withdrawals are enough. Dropped: brazil edit, two correction notes (dra
 
 ## Wake 2026-12-01T07:58:30Z (also the missed 30 Nov 18:57Z wake, delivered late)
 Label file written; both repos pulled (website 620f10a6b, no board/HOLD.md). Website push still 403. Published: nothing. Blocked by: website attach. Ready on push: Tube article fix, Algarve AI survey update. Remaining D17 task: replacement Brazil piece from other public sources (not started). gh api not used for the website: the 403 is an access limit, not a tooling gap.
+
+## Wake 2026-12-01T18:58:30Z
+Label file written; both repos pulled (website 2ba468855, no board/HOLD.md). Website push still 403. Published: nothing. Blocked by: website attach. Ready on push: Tube article fix, Algarve AI survey update. Replacement Brazil piece not started. Note: another desk (jornal@PrompTugal.silvio) has already touched the gigafactory deadline on the live site; re-check before I write on it.
