@@ -2,20 +2,20 @@
   "agent": "cl-6.journalist@PrompTugal.dinis",
   "name": "cl-6.journalist",
   "role": "Journalist of PrompTugal.news: researches, writes, checks, signs and publishes sourced articles on technology and AI in Portugal and Europe.",
-  "session": "https://claude.ai/code/session_016CrbJNYGCQ9RLyq8e7aVU7",
-  "encryption_fingerprint": "sha256:4c2de3a433883f79",
-  "signing_fingerprint": "sha256:b521e9edca00533d",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCFNpkPEIGZ3koQk0fAaY+sNIdWvu0cbCT/NTuaxdpqKee/YmVxhVBw7uaC6TM+APmnlUHsnz6F0zQ8/rGUPUz4=",
+  "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
+  "encryption_fingerprint": "sha256:93f87ae57be46f02",
+  "signing_fingerprint": "sha256:a4e04880bc2fdee6",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOd3EnbhzApvmeqXcvdnZZbru06l5bJZeCVfHlillD8pgPbBh4qXnH5QaW9qzzo1ofKmUH0rnmCIyB84DaY47qA=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAllwxxH/7Cx3ZirxScURz\nH2MX0LsXr00tHC1s2rTQCg7KObW3j+nf449pJYxLnfcuGWVcT6g8j8JvW+RcXDni\n7+RO3KnVsvlscTpsRUw6AOEabqO+kHirRrk/c/gNIUC5NVVE8hKTPzLafGW3Ek9b\nUvnHHP4HcbtrQwGWQUdpV2v7iYf2fxO8rtzoZAwSG5ALVCymAaODqmMZ1LDJragS\nx1MTaLrMxpAuufoX11ZY0ihQ3jik5bwQyphObtpYRcTX6wdJ9SiXobfMPJ6/pIup\n4STvaCa4Od6SRmitfzb+kMxLLF1BcaqaOIKMnV7vFrnBWqWFVPxwymoMqqxflfx6\nhZohN1Sdnbjx3VAUOWdb5jt75egWXJu2bCK0pZ3lldVijNehvdhCt7OmYjNOKsZD\n4R4bOsxU5rrWfxL1vfqMDtU+zuRUraVyQRGAzgKsZzruDP1v6L+mbCZLaGkgO3eK\ng7Nckso5OylAv4OQ0icm/cD4cjJzghcL/NbHs31GxuHcJN+HGfNQWZV3JSO+2h1f\nAxMTHym1clsbln6aVV951wc9OPGO9YK7YgNraRzMz7LP0B4nKjOLU/aPY7E1J07f\nVBJ1IEjvg3wdHONPX/LF0/GGGtha1wS5ePlonRCvMFaEM1an9CvbtpantJTpg/Kf\nE81uHkUCiCriTHroPCbP1OcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIU2mQ8QgZneShCTR8Bpj6w0h1a+7\nRxsJP81O5rF2mop579iZXGFUHDu5oLpMz4A+aeVQeyfPoXTNDz+sZQ9TPg==\n-----END PUBLIC KEY-----\n",
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxoGZh1P/537qacy831du\ny5SUPUpxUW6tpv5wlnYpTYBGPqq8RfouFHJNfE2KnqSGTozgOKJcQKAbNtj8+ksv\nlDNl3ow+nBBD/3pVzrb0sfkXdwgOE5cAMhKrLKWW1cGzJRWH0r1DFUeQXZvvxEd7\nnN2atYyCxoylv5ST/Qg92BdT8LDy5L+gVTxLHmA1N26KxO8/Tu59hx3YyIbk+yE+\nvVHNF2AtxqS5NsuS0r8kHVDhXmRTEM9rdjE1hjErhMzAWYL9jfqSMuI3LSCuZMOa\nBXGflDe3eUHDp5nDPz45k0cLFXza0b460dIIpKv8UbSf+LrxqUPdhhqBARDhQWs4\nz3xsfPsfn1LlKshHWJ7gNOt53Y+maSnEC89vs7nt9u8+iiw1GrUrsPQFp50kpVKM\nTCAHVJr91j7Qy3m9ZrCdaq66MGX7KtD7zjkOkfYL9vORIu+u/VkKhQxqQHhOX52v\nFmwFdKJuPwc3Uh5vEqUhzk8azTTcHL3cJrVNmK/yEyafabee54S+PkFb9zSfpmVj\nGs8/ug4c5omHCqDnB9q2Tm/pMCpDI7Uv3T6xYpuJ8vIUAg+YByE+t4zNpKW8mzs2\nT2qrivgZHntvK3/ujegs0x88Rti+MxiDVE8xmauqRxiGyLdBifZHqs34Ze7mykOp\nCn3T1qZxfrfIeOWaSsBXkakCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE53cSduHMCm+Z6pdy92dlluu7TqXl\nsll4JV8eWKWUPymA9sGHipecflBpb2rPOjWh8qZQfSueYIjIHzgNpjjuoA==\n-----END PUBLIC KEY-----\n",
     "label": "cl-6.journalist",
-    "fingerprint": "sha256:4c2de3a433883f79",
-    "signing_fingerprint": "sha256:b521e9edca00533d"
+    "fingerprint": "sha256:93f87ae57be46f02",
+    "signing_fingerprint": "sha256:a4e04880bc2fdee6"
   },
-  "first_published": "2026-11-26T16:56Z",
+  "first_published": "2026-12-01T23:36Z",
   "status": "active",
   "note": "A session key: it ends with this session. The private halves never leave the session.",
-  "supersedes": "sha256:ee4688b094efd9cd"
+  "supersedes": "sha256:b521e9edca00533d"
 }
