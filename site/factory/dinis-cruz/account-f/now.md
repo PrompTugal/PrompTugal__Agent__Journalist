@@ -84,3 +84,6 @@ Finding sent to conductor: data/site/withdrawn.json (11 Nov, standing answer 47)
 
 ## 2026-11-30T09:33:58Z D20 (rights, via conductor 09:33Z)
 Existing withdrawals are enough. Dropped: brazil edit, two correction notes (draft marked superseded). Only D17 task left: replacement Brazil piece from other public sources (Serpro, Invest Rio, Sebrae, Startups.com.br, speakers own pages); publish after the attach. Not started.
+
+## Wake 2026-12-01T07:58:30Z (also the missed 30 Nov 18:57Z wake, delivered late)
+Label file written; both repos pulled (website 620f10a6b, no board/HOLD.md). Website push still 403. Published: nothing. Blocked by: website attach. Ready on push: Tube article fix, Algarve AI survey update. Remaining D17 task: replacement Brazil piece from other public sources (not started). gh api not used for the website: the 403 is an access limit, not a tooling gap.
