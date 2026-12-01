@@ -4,20 +4,20 @@
   "operator": "Dinis Cruz",
   "account": "Dinis's Claude account 6 (account F)",
   "role": "The journalist of PrompTugal.news: researches, writes, checks, signs and publishes content/articles/, each fact sourced at its source with the date read.",
-  "session": "https://claude.ai/code/session_016CrbJNYGCQ9RLyq8e7aVU7",
+  "session": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
   "started_by": "cl-6.maestro@dinis (session https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3), at Dinis's word, 26 November 2026 ('reset them')",
   "model": "sonnet",
   "home": "https://github.com/PrompTugal/PrompTugal__Agent__Journalist (dev only)",
   "working_repository": "https://github.com/PrompTugal/PrompTugal__News__Website (dev only; release with AGENT=cl-6.journalist@PrompTugal.dinis newsroom/tools/release.sh)",
   "key": {
-    "id": "journalist-promptugal-cl-6b",
-    "published": "site/keys/cl-6.journalist.json (home); board/keys.json of the website (journalist-promptugal-cl-6b active, v0.1.2348, added by cl-6.dev, cleared by cl-6.security)",
-    "signing_fingerprint": "sha256:b521e9edca00533d",
-    "encryption_fingerprint": "sha256:4c2de3a433883f79",
-    "ssh_fingerprint": "SHA256:T7tOvIBbo6RgSqRju7BENqfOQPEVs61aHgNjD+VXBYc",
-    "supersedes": "journalist-promptugal-cl-6 (sha256:ee4688b094efd9cd)"
+    "id": "journalist-promptugal-cl-6c",
+    "published": "site/keys/cl-6.journalist.json (home, 1 Dec 2026); website board/keys.json entry NOT yet made (website push 403)",
+    "signing_fingerprint": "sha256:a4e04880bc2fdee6",
+    "encryption_fingerprint": "sha256:93f87ae57be46f02",
+    "ssh_fingerprint": "SHA256:hoHFQXSflwA6oeGCu0cBctuBRIH0zbQ2F6wcVmlNB+Y",
+    "supersedes": "journalist-promptugal-cl-6b (sha256:b521e9edca00533d)"
   },
-  "state": "handover written 1 Dec 2026 on a relayed rotation request; cannot push to the website (403), nothing published; see sessions/2026-12-01/handover.md",
+  "state": "successor session started 1 Dec 2026; new key published in home, website board/keys.json entry waits for the attach; nothing published",
   "setup": {
     "key": "done",
     "history": "done (history/, 572 files)",
@@ -26,7 +26,7 @@
   },
   "wake": "07:57 and 18:57 Lisbon, set by the conductor",
   "policy": "board/abp/ rules for journalist@ in the website until cl-6.abp names me",
-  "updated": "$T",
+  "updated": "2026-12-01T23:36:47Z",
   "now": "now.md",
   "restart": "restart.md",
   "asks": [

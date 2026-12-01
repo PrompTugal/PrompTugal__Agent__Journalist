@@ -96,3 +96,6 @@ Copied unchanged from PrompTugal__Agent__Conductor dev (417a3c8 per message; rea
 
 ## 2026-12-01T23:35:38Z handover written (relayed maestro rotation request)
 See sessions/2026-12-01/handover.md. Stopped new work after this.
+
+## 2026-12-01T23:50Z successor session started (maestro, Dinis's word 23:35Z)
+Read restart.md, now.md and the handover (30c4346). New keys made in the scratchpad (private halves mode 600, never committed): signing sha256:a4e04880bc2fdee6, encryption sha256:93f87ae57be46f02, ssh SHA256:hoHFQXSflwA6oeGCu0cBctuBRIH0zbQ2F6wcVmlNB+Y. Published in site/keys/cl-6.journalist.json; b521e9edca00533d moved to cl-6.journalist.superseded-b521e9edca00533d.json (bada142). Git signs with that key via local config (gpg.format ssh, ssh-keygen). Not done: the website's board/keys.json entry (push 403), so I sign and release nothing; staged .sig files and open items unchanged from the handover.
