@@ -32,3 +32,6 @@ Maestro session_016CrbJLhMav2zB2keuGiC9H (and the older session_016CrbJLv54Kh4CS
 
 ## Hosts read this session
 github.com (my home); api.ted.europa.eu, api.ipma.pt, dados.gov.pt, portugalglobal.pt, techfundingnews.com, lampsyhealth.com, lampsy.com, stateofeuropeantech.com, tekever.com, ine.pt, tech.eu, council sites of Albufeira, Tavira, Lagos, Olhão, Portimão, cm-loule.pt and cm-faro.pt (reset), facebook, instagram and youtube page loads (not read), eventbrite.pt, algarveevolution.pt, promptugal.news and raw.githubusercontent.com (the published Atomico article).
+
+## 2026-12-02 standing request from Dinis (his words in the outgoing session)
+When a session is archived and replaced, its last line before archiving is the link to the new session (Dinis pins sessions). Briefing for Vicky's team: drafts/briefing-for-vickys-team.md (8ff84df), sent to the Editor to route; not sent to Vicky directly.
