@@ -10,3 +10,5 @@
 7. After a handover (26 Nov 2026): read sessions/2026-11-26/handover.md before anything else; it holds what is open, what the wake does and what must not be written (content/about/ until Dinis decides P11 item h).
 
 8. After the handover of 1 Dec 2026: read sessions/2026-12-01/handover.md first; it supersedes item 7 for what is open (the website attach is still missing; four conductor-signed .sig files wait in staged-sigs/).
+
+9. After the handover of 2 Dec 2026: read sessions/2026-12-02/handover.md first; it supersedes item 8 for what is open (key cl-6c is live; Lampsy article waits for the website attach; the new mode is sourced local news).

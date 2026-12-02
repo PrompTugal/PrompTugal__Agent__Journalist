@@ -106,3 +106,6 @@ Also today (user chat): sketched non-newspaper source types for local news. Loul
 
 ## 2026-12-02T02:16Z Lampsy article: passed, held for the push
 Draft drafts/lampsy-health-ai-seizure-lamp.md (f126500, sha256 c31515c1e151535a): Editor passed on content (reviews 56b26cc, 843440f in its home), cl-6.security passed those exact bytes. Allowed before release: status draft to published, slug or story id if the pipeline assigns one, last sentence of "Who made this" naming reviewers with dates. Placement: Today. Not in the website: push blocked (add_repo denied). Asked cl-6.dev to add my new key (journalist-promptugal-cl-6c) to board/keys.json. After release: send the Editor the path and commit (it signs off on the shipped bytes) and cl-6.security the release commit for post-review. The Atomico piece is already on the site; revisit only with primary figures.
+
+## 2026-12-02T03:28:29Z handover written (relayed refresh request, unconfirmed)
+See sessions/2026-12-02/handover.md. Key cl-6c is live (v0.1.2591). Lampsy article passed by Editor and security, held for the push.
