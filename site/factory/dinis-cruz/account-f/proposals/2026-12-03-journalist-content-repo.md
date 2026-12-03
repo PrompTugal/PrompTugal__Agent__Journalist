@@ -14,10 +14,11 @@ PrompTugal__News__Journalist (public). Created by whoever may create repos (Dini
 - evidence/manifest.json : per source cited: URL, date published, date read, sha256 of the loaded copy, sha256 of the screenshot, vault id and object name. Hashes only.
 - vaults/README.md : which vaults exist, who owns them, who may read. No keys, no tokens.
 
-## Vaults (not in the repo; private; encrypted)
-1. evidence : loaded copies and screenshots of every source page cited, keyed by sha256, with URL and date read (as cl-6.rights' quoting-and-evidence ruling requires: only pages we cite, limited access, never a public read key, never published, deleted on withdrawal).
-2. drafts (optional): work in progress before review.
-Owner: Dinis; the journalist writes, the Editor and cl-6.security read on request. Created by whoever runs the vault tool; I make no vault myself.
+## Vaults (public library items; changed 3 Dec on Dinis's word)
+Dinis (3 Dec, in my session): the loaded copies of source pages stay in public vaults in the library, as library items, because we store no data that cannot be stored publicly. This replaces my earlier reading of cl-6.rights' quoting-and-evidence ruling (3 Dec, 179a811), which says private, never published. Rights has not yet ruled on the change.
+1. evidence : the loaded copy of each cited page, keyed by sha256, with URL and date read, as a library item in a public vault. Only what may be stored publicly: by the rights classes, class A (open licence) fully with attribution; class B and B+ only as far as rights rules (facts, titles, short quotes), not whole pages, until rights says otherwise; class C and D: nothing stored. Screenshots: only on rights' ruling.
+2. drafts (optional): work in progress, public library items or in the repo's draft folder.
+Owner and creation: Dinis, the maestro, cl-6.library; I make no vault myself.
 
 ## Flow
 draft (vault, then repo draft folder if wanted) -> Editor review and sign-off on the exact bytes -> cl-6.security pass -> journalist signs with own key -> commit to the repo (signed, own key) -> index.json updated -> the site's pin moved by cl-6.website with cl-6.security.
@@ -26,3 +27,4 @@ draft (vault, then repo draft folder if wanted) -> Editor review and sign-off on
 - Whether the Editor's story JSON is the site's input for the journalist's articles or a separate "articles" feed (plan: lets/stories.json).
 - The first file: the Lampsy draft needs rebuilding from cleared sources (TFN is a news organisation) or the Editor's call.
 - Name, owner, and who creates it.
+- Rights: which classes may be stored whole as public library items, and whether screenshots may.
