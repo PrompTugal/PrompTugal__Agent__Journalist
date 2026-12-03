@@ -28,3 +28,11 @@ draft (vault, then repo draft folder if wanted) -> Editor review and sign-off on
 - The first file: the Lampsy draft needs rebuilding from cleared sources (TFN is a news organisation) or the Editor's call.
 - Name, owner, and who creates it.
 - Rights: which classes may be stored whole as public library items, and whether screenshots may.
+
+## Rights ruling on the public evidence (cl-6.rights, record 2b69c36, Addendum 1; read 3 Dec 02:06Z; not legal advice, and rights had not opened this proposal)
+- Whole as public library items, with source and read date: class A (CC0, CC BY, CC BY-SA, OGL, ODbL, public domain) with a licence file beside each item (credit, link, licence, read date, changes; share-alike items keep that licence); and official acts and notices of public bodies (unprotected by law).
+- Screenshots as public items: the same two groups only.
+- Class B+ (ulisboa.pt, pci.pt): no public copy (their exception covers journalistic use in our own articles, not republishing their pages whole). Class B (no terms found) and the out hosts: no public copy; keep URL, read date, sha256 of what we read, and our own facts. Class C and D: nothing.
+- A private evidence capture for B sources remains rights' earlier recommendation, the footing it is least sure of: Dinis or a lawyer decides.
+- Withdrawal: remove the item when its owner or licensor asks; when the licence changes or the source says it was published in error; when the article it supports is withdrawn and nothing else cites it; at once if it holds a private person's details. Open licences are not revocable for copies others took, so remove our hosting and note the date.
+Effect on this proposal: the evidence vault holds only class A and official-act items; every other source appears in evidence/manifest.json as URL, date read and sha256 only. Open for Dinis: whether a private capture for class B sources is wanted.
