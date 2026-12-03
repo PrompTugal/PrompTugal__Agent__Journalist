@@ -42,3 +42,13 @@ No private data and no private sources: everything is done on public sources. So
 
 ## Mapped by evidence, with the Ontologist (Dinis, 3 Dec, in my session)
 The Ontologist exists: cl-6.ontologist@PrompTugal.dinis, home PrompTugal__Agent__Ontologist (role: the schemas, the derivation of entities from what the desks write, the knowledge graph of companies, people, events, topics, places, organisations and stories, each fact with its source and the date read; it keeps data/site/places-registry.json). Proposal: each article's JSON carries an evidence map, claim by claim: claim text or id, source id, the manifest entry (URL, date read, sha256) and, for class A and official acts, the library item. Entities named in an article (organisations, places, events) are tagged with the Ontologist's ids (place ids only from the registry, read at the time; builds_on slugs only of earlier articles). The Ontologist derives the graph from that map and reviews the schema; I do not invent ids. Not agreed with it yet.
+
+## Ontologist's reply (cl-6.ontologist, 3 Dec ~10:51Z; peer note, material; schemas read by it from the website's data/schemas by public clone; it changed nothing)
+1. Reuse existing shapes. Claim: {id, text, kind (fact|estimate|opinion|testimony), source id(s), quote?, published?, read_on, about[]}. Source: {id, url, title, publisher, published, read_on, read_by, access: public, what_it_says}, with sha256 added (a schema change by the Ontologist, patched for cl-6.security to pass). Article JSON: a claims array plus a sources array.
+2. Entity refs: <type>:<id> (company, organisation, person, event, place, topic, story, article) or local:<slug> when the graph lacks it. Never invent a graph id. Place ids from data/site/places-registry.json read at the time.
+3. builds_on: earlier articles only, as article:<slug>.
+4. A class A or official-act library item goes on the source entry (item id, licence file), not the claim.
+5. A class B source with no public copy: source entry is URL, read_on, sha256; the claim carries our own words; no long quotes in the quote field.
+6. No named private person in the JSON; public office-holders and company officers only.
+7. Needs from the journalist: stable claim ids once an article is signed off. It derives the graph from the map and never edits our files.
+Undecided (website and Editor): whether the JSON is the site's input or a separate articles feed.
