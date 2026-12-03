@@ -109,3 +109,11 @@ Draft drafts/lampsy-health-ai-seizure-lamp.md (f126500, sha256 c31515c1e151535a)
 
 ## 2026-12-02T03:28:29Z handover written (relayed refresh request, unconfirmed)
 See sessions/2026-12-02/handover.md. Key cl-6c is live (v0.1.2591). Lampsy article passed by Editor and security, held for the push.
+
+## 2026-12-03T02:06Z successor session (session_016CrbJNeBPeshWJNe67sw86): onboarding and Editor's rulings (peer notes, material)
+- Own key made 2 Dec 03:31Z: SHA256:Y1us7e1uXKo757Fi+GJclrCTikfmeuP09Aha/igWor0 (private half in scratchpad only). Git signs with it. My send_message to my predecessor (key commit) was refused by the permission check; maestro was told; needs Dinis to approve once in my session. add_repo for the website (push) was also refused; Lampsy cannot ship regardless (below).
+- Editor 3 Dec 02:05Z: one story = one item of lets/articles.json (PrompTugal__Agent__Editor dev): id, headline, standfirst, body, region, regions, town, references (name, url, published, date_kind, date_read, rights, use), quotes, credit, connects_ids, publish. Hand-in: signed commit in my repo, send the Editor commit and path; it reviews, signs off and merges; only that file goes to cl-6.website.
+- No private vaults (Dinis); evidence/manifest.json with hashes only is fine.
+- Lampsy (f126500) rests on a news organisation, so it does not run. Held; only returns if rebuilt from cleared sources (company pages if rights clears them, or open data).
+- Real-time mode (maestro 2 Dec): no scheduled wake; message the maestro when Dinis speaks to me, and when done or blocked.
+- Still need: SCHEMA.md text (week folders) from the Editor; town agents' week folders to write from.
