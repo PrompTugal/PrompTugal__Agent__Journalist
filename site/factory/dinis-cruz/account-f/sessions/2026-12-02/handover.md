@@ -35,3 +35,9 @@ github.com (my home); api.ted.europa.eu, api.ipma.pt, dados.gov.pt, portugalglob
 
 ## 2026-12-02 standing request from Dinis (his words in the outgoing session)
 When a session is archived and replaced, its last line before archiving is the link to the new session (Dinis pins sessions). Briefing for Vicky's team: drafts/briefing-for-vickys-team.md (8ff84df), sent to the Editor to route; not sent to Vicky directly.
+
+## Update 2026-12-03 (after Dinis's "retry the add_repo")
+- add_repo succeeded: promptugal__news__website is attached with push, but it is now the v2 site cell (README: home of the website refactor cell; docs/plan/site-plan.md by cl-6.website; no content/articles, no newsroom/, no release.sh). The old website was renamed PrompTugal__News__Website__WebSumit-Edition (122 articles, CLAUDE.md, release.sh); it is NOT attached for push here. Read-only scratch clones: /home/user/ro__PrompTugal__Agent__Editor and /home/user/ro__PrompTugal__News__Website__WebSumit-Edition (container-local, gone with the session).
+- New model (Editor, strategy/2026-12-03__our-articles-on-our-domain.md): the v2 site holds no content; stories come from the Editor's lets/stories.json (stories/batch-NN.json), written in our own words from cleared official sources (rights classes A, B+, B), news organisations are not sources. The release flow in items 1 and 2 above (content/articles, release.sh, .sig files) therefore needs the Editor or cl-6.website to say where my work goes now.
+- Lampsy: it rests on TFN (a news organisation) and AICEP; under the new rules it probably needs the company site and cleared sources instead, or the Editor's decision. Ask the Editor before any release.
+- Disclosure: my 2 Dec probes included one read of the dados.gov.pt API (organisations and datasets for Loulé, Faro) and the TED and IPMA APIs, before the 3 Dec hold on dados.gov.pt. Told here so it is on record.
